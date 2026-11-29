@@ -635,7 +635,6 @@ export default function AboutPage() {
             }}
           >
             {[
-              "Android app — in closed testing now, public release coming soon",
               "More languages (Turkish, French, Spanish, Indonesian, and more)",
               "Audio recitation by Shia qaris",
             ].map((item, i) => (
@@ -804,9 +803,9 @@ export default function AboutPage() {
               marginBottom: "20px",
             }}
           >
-            The iOS app is available now on the App Store, with a home screen
-            widget for each day&apos;s ayah. The Android app is in closed
-            testing and coming soon. Built with React Native and WidgetKit.
+            The iOS app is available now on the App Store, and the Android
+            app is live on Google Play — both with a home screen widget for
+            each day&apos;s ayah. Built with React Native and WidgetKit.
           </p>
 
           <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
@@ -835,7 +834,8 @@ export default function AboutPage() {
                 iOS — Download on the App Store
               </span>
             </a>
-            <div
+            <a
+              href="https://play.google.com/store/apps/details?id=com.fivesllc.tathirquran"
               style={{
                 display: "inline-flex",
                 alignItems: "center",
@@ -843,8 +843,7 @@ export default function AboutPage() {
                 padding: "10px 20px",
                 border: "0.5px solid rgba(201,162,39,0.4)",
                 borderRadius: "2px",
-                opacity: 0.6,
-                cursor: "not-allowed",
+                textDecoration: "none",
               }}
             >
               <span style={{ fontSize: "16px" }}>🤖</span>
@@ -857,9 +856,9 @@ export default function AboutPage() {
                   color: "#0d0a04",
                 }}
               >
-                Android — Coming Soon
+                Android — Get it on Google Play
               </span>
-            </div>
+            </a>
           </div>
         </section>
       </div>
