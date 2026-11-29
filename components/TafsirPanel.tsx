@@ -46,7 +46,7 @@ export default function TafsirPanel({ tafsirEntries }: TafsirPanelProps) {
   if (!tafsirEntries || tafsirEntries.length === 0) {
     return (
       <div style={{ marginTop: 8 }}>
-        <button className="w4-tafsir-btn" disabled style={{ opacity: 0.5, cursor: "default" }}>
+        <button className="w4-tafsir-btn" disabled style={{ opacity: 1, cursor: "default", color: "#7a5c00", borderColor: "rgba(122,92,0,0.65)", fontWeight: 600 }}>
           TAFSIR BEING ADDED — CHECK BACK SOON
         </button>
       </div>
