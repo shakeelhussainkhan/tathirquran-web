@@ -12,15 +12,12 @@ export default function DownloadButtons() {
         iOS — Download on the App Store
       </a>
       <a
-        href="#"
+        href="https://play.google.com/store/apps/details?id=com.fivesllc.tathirquran"
         className="download-btn"
-        aria-label="Download on Google Play — coming soon"
-        tabIndex={-1}
-        onClick={(e) => e.preventDefault()}
-        style={{ opacity: 0.6, cursor: "not-allowed" }}
+        aria-label="Get it on Google Play"
       >
         <AndroidIcon />
-        Android — Soon
+        Android — Get it on Google Play
       </a>
     </div>
   );
