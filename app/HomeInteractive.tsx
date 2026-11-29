@@ -344,47 +344,31 @@ export default function HomeInteractive({
         {/* Tafsir panel */}
         <TafsirPanel tafsirEntries={currentTafsirEntries} />
 
+        {/* App store badges */}
+        <div style={{ display: "flex", justifyContent: "center", gap: "12px", flexWrap: "wrap", marginTop: "20px" }}>
+          <a href="https://apps.apple.com/app/tathirquran/id6811745113" style={{ textDecoration: "none" }} aria-label="Download on the App Store">
+            <div style={{ display: "flex", alignItems: "center", gap: "10px", backgroundColor: "#201503", border: "1px solid #8b6520", borderRadius: "8px", padding: "8px 18px" }}>
+              <span style={{ fontSize: "22px", color: "#f7ead1", lineHeight: 1 }}></span>
+              <span style={{ display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
+                <span style={{ fontFamily: "Inter, sans-serif", fontSize: "8px", letterSpacing: "0.08em", textTransform: "uppercase", color: "#d8c690", lineHeight: 1.2 }}>Download on the</span>
+                <span style={{ fontFamily: "Inter, sans-serif", fontSize: "15px", fontWeight: 600, color: "#ffffff", lineHeight: 1.2 }}>App Store</span>
+              </span>
+            </div>
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=com.fivesllc.tathirquran" style={{ textDecoration: "none" }} aria-label="Get it on Google Play">
+            <div style={{ display: "flex", alignItems: "center", gap: "10px", backgroundColor: "#201503", border: "1px solid #8b6520", borderRadius: "8px", padding: "8px 18px" }}>
+              <span style={{ fontSize: "18px", color: "#f7ead1", lineHeight: 1 }}>▶</span>
+              <span style={{ display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
+                <span style={{ fontFamily: "Inter, sans-serif", fontSize: "8px", letterSpacing: "0.08em", textTransform: "uppercase", color: "#d8c690", lineHeight: 1.2 }}>Get it on</span>
+                <span style={{ fontFamily: "Inter, sans-serif", fontSize: "15px", fontWeight: 600, color: "#ffffff", lineHeight: 1.2 }}>Google Play</span>
+              </span>
+            </div>
+          </a>
+        </div>
+
         {/* Bottom row */}
         <div className="w4-bottom-row">
           <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "6px" }}>
-            <div style={{ display: "flex", gap: "8px" }}>
-              <a
-                href="https://apps.apple.com/app/tathirquran/id6811745113"
-                style={{ textDecoration: "none" }}
-              >
-                <div style={{
-                  fontFamily: "Inter, sans-serif",
-                  fontSize: "9px",
-                  letterSpacing: "0.12em",
-                  textTransform: "uppercase",
-                  color: "rgba(201,162,39,0.55)",
-                  border: "0.5px solid rgba(201,162,39,0.25)",
-                  padding: "5px 14px",
-                  borderRadius: "2px",
-                  display: "inline-block",
-                }}>
-                  ⬡ App Store — Download
-                </div>
-              </a>
-              <a
-                href="https://play.google.com/store/apps/details?id=com.fivesllc.tathirquran"
-                style={{ textDecoration: "none" }}
-              >
-                <div style={{
-                  fontFamily: "Inter, sans-serif",
-                  fontSize: "9px",
-                  letterSpacing: "0.12em",
-                  textTransform: "uppercase",
-                  color: "rgba(201,162,39,0.55)",
-                  border: "0.5px solid rgba(201,162,39,0.25)",
-                  padding: "5px 14px",
-                  borderRadius: "2px",
-                  display: "inline-block",
-                }}>
-                  ⬡ Google Play — Coming Soon
-                </div>
-              </a>
-            </div>
             <NotifySignup />
           </div>
           <div className="w4-links">
