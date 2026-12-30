@@ -860,6 +860,60 @@ export default function AboutPage() {
               </span>
             </a>
           </div>
+
+          <p
+            style={{
+              fontFamily: "'Cormorant Garamond', serif",
+              fontSize: "16px",
+              color: "#2a1f08",
+              lineHeight: 1.7,
+              marginTop: "24px",
+              marginBottom: "12px",
+            }}
+          >
+            If TathirQuran has become part of your morning, a rating helps
+            other Shia readers find it — and sharing it with family is the
+            sadaqah jariyah that keeps it free for everyone.
+          </p>
+
+          <div style={{ display: "flex", gap: "16px", flexWrap: "wrap" }}>
+            <a
+              href="https://apps.apple.com/app/tathirquran/id6811745113?action=write-review"
+              style={{
+                fontFamily: "'Inter', sans-serif",
+                fontSize: "12px",
+                color: "#c9a227",
+                letterSpacing: "0.08em",
+                textDecoration: "none",
+              }}
+            >
+              ★ Rate on the App Store
+            </a>
+            <a
+              href="https://play.google.com/store/apps/details?id=com.fivesllc.tathirquran"
+              style={{
+                fontFamily: "'Inter', sans-serif",
+                fontSize: "12px",
+                color: "#c9a227",
+                letterSpacing: "0.08em",
+                textDecoration: "none",
+              }}
+            >
+              ★ Rate on Google Play
+            </a>
+            <a
+              href="https://wa.me/?text=Start%20every%20morning%20with%20a%20verse%20of%20the%20Quran%20%E2%80%94%20TathirQuran%20is%20free%20forever%3A%20https%3A%2F%2Ftathirquran.com"
+              style={{
+                fontFamily: "'Inter', sans-serif",
+                fontSize: "12px",
+                color: "#c9a227",
+                letterSpacing: "0.08em",
+                textDecoration: "none",
+              }}
+            >
+              Share on WhatsApp
+            </a>
+          </div>
         </section>
       </div>
 
